@@ -1,0 +1,17 @@
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+.env
+pyvenv.cfg
+
+# --- Angular / Node.js ---
+node_modules/
+dist/
+.angular/
+.sass-cache/
+
+# --- IDEs / System ---
+.vscode/
+.DS_Store
+Thumbs.db
